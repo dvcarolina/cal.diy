@@ -41,7 +41,7 @@ O usuário via um item de lista vazio na tela de autorização OAuth, sem entend
 | **Antes** | Item de lista vazio na página de consentimento OAuth |
 | **Depois** | Item exibe: "Read and write your organization's custom attributes" |
 
-**Pull Request:** https://github.com/dvcarolina/cal.diy/pull/[NÚMERO]
+**Pull Request:** https://github.com/dvcarolina/cal.diy/pull/6
 
 ---
 
@@ -74,7 +74,7 @@ O usuário via um item de lista vazio na tela de autorização OAuth, sem entend
 1. **Strategy Pattern** — Interface `Calendar` já existente em `@calcom/types/Calendar` formalizada com a Factory
 2. **Factory Method** — `CalendarAdapterFactory` centraliza criação de adapters sem expor implementações concretas
 
-**Pull Request:** https://github.com/dvcarolina/cal.diy/pull/[NÚMERO]
+**Pull Request:** https://github.com/dvcarolina/cal.diy/pull/3
 
 ---
 
@@ -82,12 +82,12 @@ O usuário via um item de lista vazio na tela de autorização OAuth, sem entend
 
 | PR | Branch | Título | Autor | Status |
 |----|--------|--------|-------|--------|
-| **PR1** | `docs/architecture` | `docs: add architecture documentation for cal.diy` | dvcarolina | [Link] |
-| **PR2** | `docs/patterns-smells` | `docs: identify code smells and design patterns in cal.diy` | dvcarolina | [Link] |
-| **PR3** | `refactor/solid-patterns` | `refactor: extract iCal utils and add CalendarAdapterFactory (SRP + OCP)` | dvcarolina | [Link] |
-| **PR4** | `test/cypress-e2e` | `test: add Cypress E2E acceptance tests` | Brendameloliveira | [Link] |
-| **PR5** | `ci/add-cypress-pipeline` | `ci: add Cypress E2E tests and security audit to pipeline` | Brendameloliveira | [Link] |
-| **PR6** | `fix/issue-29784-untranslated-oauth-scope` | `fix: add missing translation for oauth_scope_org_attributes_read_write` | Brendameloliveira | [Link] |
+| **PR1** | `docs/architecture` | `docs: add architecture documentation for cal.diy` | dvcarolina | [#1](https://github.com/dvcarolina/cal.diy/pull/1) |
+| **PR2** | `docs/patterns-smells` | `docs: identify code smells and design patterns in cal.diy` | dvcarolina | [#2](https://github.com/dvcarolina/cal.diy/pull/2) |
+| **PR3** | `refactor/solid-patterns` | `refactor: extract iCal utils and add CalendarAdapterFactory (SRP + OCP)` | dvcarolina | [#3](https://github.com/dvcarolina/cal.diy/pull/3) |
+| **PR4** | `test/cypress-e2e` | `test: add Cypress E2E acceptance tests` | Brendameloliveira | [#4](https://github.com/dvcarolina/cal.diy/pull/4) |
+| **PR5** | `ci/add-cypress-pipeline` | `ci: add Cypress E2E tests and security audit to pipeline` | Brendameloliveira | [#5](https://github.com/dvcarolina/cal.diy/pull/5) |
+| **PR6** | `fix/issue-29784-untranslated-oauth-scope` | `fix: add missing translation for oauth_scope_org_attributes_read_write` | Brendameloliveira | [#6](https://github.com/dvcarolina/cal.diy/pull/6) |
 
 ---
 
