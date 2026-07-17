@@ -215,6 +215,7 @@ export function Authorize() {
           </li>
           <li className="relative pl-5">
             <span className="absolute left-0">&#10003;</span>
+            {t("oauth_scope_org_attributes_read_write")}
           </li>
           <li className="relative pl-5">
             <span className="absolute left-0">&#10003;</span>
